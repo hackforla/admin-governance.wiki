@@ -1,5 +1,6 @@
 #### Steps
 
+- Create a shared Google drive with the naming convention CC#
 - Create a new repo with the naming convention CC#
 - Create the first issue using this as a template https://github.com/hackforla/CC3/issues/1
 - Create a 'Lock Down Project' issue (if required) using https://github.com/hackforla/CC2/issues/2
